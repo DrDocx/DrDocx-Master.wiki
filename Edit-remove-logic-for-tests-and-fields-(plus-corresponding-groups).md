@@ -6,7 +6,7 @@ Basically, we don't want to mess with any existing test results or field values.
 
 * **Case 2:** Field values do use the field that was *edited*.
 
-  In this case, we make a copy of the field record and make the edits to the new copy. Then, we put that field in the place of the old field in its field group. We mark the *old* field as hidden but do NOT delete it.
+  In this case, we update the record so the changes would just propagate.
 
 * **Case 3:** Field values do use the field that was *deleted*:
 
